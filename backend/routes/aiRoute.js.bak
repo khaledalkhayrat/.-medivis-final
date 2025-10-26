@@ -1,0 +1,8 @@
+import express from 'express';
+const router = express.Router();
+
+import { askAI } from '../controllers/aiController.js';
+
+router.post('/ask', askAI);
+
+export default router;
